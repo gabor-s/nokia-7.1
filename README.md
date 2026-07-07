@@ -17,15 +17,15 @@ https://nokia-sdm660.github.io/#twrp-for-nokia-phones--temporary-boot-
 
 ## Install your custom ROM
 
-- Download Nokia repartition tool and select [3.5G S 1G V] button.( It will automatically resize your system & vendor partitions and directly boot in to universal twrp. )
-- Type adb reboot bootloader
-- Download my latest twrp builds from twrp official website or from my webpage
+- download Nokia repartition tool and select [3.5G S 1G V] button.( It will automatically resize your system & vendor partitions and directly boot in to universal twrp. )
+- type adb reboot bootloader
+- download my latest twrp builds from twrp official website or from my webpage
 - type fastboot devices 
-- Type fastboot boot twrp-xyz.img
-- Your phone should boot in to latest twrp build and select swipe to allow modifications
-- Select advance
-- Select adb sideload
-- Type adb sideload rom-xyz.zip
+- type fastboot boot twrp-xyz.img
+- your phone should boot in to latest twrp build and select swipe to allow modifications
+- select advance
+- select adb sideload
+- type adb sideload rom-xyz.zip
 - adb reboot system
 
 ## Resources
