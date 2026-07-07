@@ -1,0 +1,5 @@
+# https://jasonstitt.com/gitignore-whitelisting-patterns
+/*
+!bin
+!.gitignore
+!README.md
